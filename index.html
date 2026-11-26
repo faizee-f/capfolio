@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -99,7 +98,10 @@ section{padding:104px 0}
 .quote{background:var(--forest);color:var(--cream);border-radius:30px;padding:44px;position:sticky;top:110px}
 .quote h3{font-size:30px;font-weight:600;line-height:1.25;color:#fff}
 .quote p{margin-top:18px;color:#cfe0d1}
-.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:70px}
+.pts{display:grid;grid-template-columns:repeat(6,1fr);gap:40px;margin-top:44px}
+.about .wrap.vision{display:block}
+.pts>div{grid-column:span 2}.pts>div:nth-child(n+4){grid-column:span 3}
+.pts .n{display:block;font:600 13px Poppins,sans-serif;color:var(--teal);letter-spacing:.12em;margin-bottom:6px}
 .pts h3{font-size:21px;color:var(--forest);padding-top:18px;border-top:2px solid var(--sage)}
 .pts p{margin-top:10px;color:var(--muted);font-size:15.5px}
 
@@ -110,7 +112,7 @@ section{padding:104px 0}
 .partner p{max-width:28em;color:#d6e4d8}
 
 /* contact */
-.contact .boxes{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.contact .boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .box{background:var(--card);border:1px solid #d6e0d1;border-radius:26px;padding:32px;display:flex;flex-direction:column;gap:6px;text-decoration:none;transition:border-color .25s,transform .25s}
 .box:hover{border-color:var(--brand);transform:translateY(-4px)}
 .box small{color:var(--muted);font-size:14px}
@@ -118,6 +120,7 @@ section{padding:104px 0}
 .box em{font-style:normal;margin-top:14px;font:600 14px Poppins,sans-serif;color:var(--brand)}
 footer{background:var(--deep);color:#a9bfae;padding:48px 0 56px;font-size:14px}
 footer .wrap{display:grid;gap:18px}
+footer .yt{color:#fff;font-weight:500;text-decoration:underline;text-underline-offset:3px}footer .yt:hover{color:var(--mint)}
 footer b{color:#fff;font:600 17px Poppins,sans-serif}
 .float{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:0 14px 30px -10px rgba(6,40,26,.6)}
 
@@ -137,6 +140,7 @@ section{padding:72px 0}
 .about .wrap{grid-template-columns:1fr;gap:40px}
 .quote{position:static}
 .pts,.contact .boxes{grid-template-columns:1fr}
+.pts>div,.pts>div:nth-child(n+4){grid-column:auto}
 .pts{gap:28px;margin-top:48px}
 }
 
@@ -278,10 +282,15 @@ dialog.pm::backdrop{background:rgba(6,40,26,.6);backdrop-filter:blur(4px)}
    <div role="listitem" class="node c5" style="--x:15.76%;--y:38.88%" data-wa="Hi CAPfolio, I'd like to know more about your brokerage services." data-title="Brokerage Services Also Available" data-desc="At Capfolio, we aim to make your stock market journey convenient by offering access to brokerage services. Through our brokerage partnership, clients can explore stock market trading and investment opportunities through a trading account. Our services cover equity, derivatives and other available market segments. We focus on making the trading experience more accessible and convenient for our clients. From account opening to getting started with market transactions, we aim to provide the necessary support. Our goal is to bring trading services and financial guidance together under one platform. Trade, invest and explore the financial markets with Capfolio." aria-haspopup="dialog"><span class="n">5</span><b>Brokerage Services Also Available</b><span class="more">Read more</span></div>
   </div>
  </div>
-  <div class="wrap pts">
-  <div><h3>Personal support</h3><p>You talk to a real person on WhatsApp, not a ticket queue.</p></div>
-  <div><h3>Risk comes first</h3><p>Every idea starts with how much you can afford to lose.</p></div>
-  <div><h3>Long-term relationships</h3><p>We measure success by the clients who stay with us year after year.</p></div>
+  <div class="wrap vision">
+  <div class="head" style="margin:70px auto 0;text-align:center"><h2>Our vision</h2></div>
+  <div class="pts">
+  <div><span class="n">01</span><h3>Changing the Mindset Around Trading</h3><p>We aim to reshape how society perceives the financial markets by moving beyond the idea of trading as a quick-profit opportunity and promoting a more disciplined, informed approach to wealth creation.</p></div>
+  <div><span class="n">02</span><h3>Building a Portfolio Culture</h3><p>Our vision is to build a portfolio culture, not just a trading culture, where individuals focus on long-term financial growth through diversified investments rather than depending solely on daily market activity.</p></div>
+  <div><span class="n">03</span><h3>Smarter &amp; Balanced Market Participation</h3><p>We prioritise fundamentally driven stock investments, with selective participation in index trading such as Nifty, encouraging discipline, risk awareness and a balanced approach to market opportunities.</p></div>
+  <div><span class="n">04</span><h3>Beyond Traditional Advisory</h3><p>We aspire to bring a new perspective to the financial advisory sector by making financial guidance more transparent, responsible, educational and focused on the long-term interests of investors.</p></div>
+  <div><span class="n">05</span><h3>A Complete Financial Approach</h3><p>Through stocks, SIPs, mutual funds, insurance and strategic investment planning, we aim to help individuals build a more structured financial journey with diversification, protection and long-term wealth creation at its core.</p></div>
+  </div>
  </div>
 </section>
 
@@ -295,18 +304,19 @@ dialog.pm::backdrop{background:rgba(6,40,26,.6);backdrop-filter:blur(4px)}
 
 <section id="contact" class="contact">
  <div class="wrap">
-  <div class="head"><h2>Talk to us</h2><p>WhatsApp is the fastest way to reach us. Choose a number, send an email or find us on Instagram.</p></div>
+  <div class="head"><h2>Talk to us</h2><p>WhatsApp is the fastest way to reach us. Choose a number, send an email or find us on Instagram and YouTube.</p></div>
   <div class="boxes">
    <a class="box" data-wa="Hi CAPfolio, I'd like to speak with someone about investing." data-num="919074789216"><small>WhatsApp</small><b>+91 90747 89216</b><em>Open chat</em></a>
    <a class="box" data-wa="Hi CAPfolio, I'd like to speak with someone about investing." data-num="917854029862"><small>WhatsApp</small><b>+91 78540 29862</b><em>Open chat</em></a>
    <a class="box" href="mailto:capfolioinvestments@gmail.com"><small>Email</small><b>capfolioinvestments @gmail.com</b><em>Send an email</em></a>
    <a class="box" href="https://www.instagram.com/cap_folio/" target="_blank" rel="noopener"><small>Instagram</small><b>@cap_folio</b><em>Follow us</em></a>
+   <a class="box" href="https://www.youtube.com/@capfolio-f5d" target="_blank" rel="noopener"><small>YouTube</small><b>@capfolio-f5d</b><em>Watch our channel</em></a>
   </div>
  </div>
 </section>
 </main>
 <a class="btn mint float" data-wa="Hi CAPfolio, I have a question."><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>Chat</a>
-<footer><div class="wrap"><b>CAPfolio</b><p>Empowering Wealth. Enabling Growth. Creating Financial Freedom.</p><p>Investments in the securities market are subject to market risk. Trading in futures and options carries a high level of risk and may not suit every investor. Read all related documents carefully and consider your risk appetite before investing. Past performance does not guarantee future returns.</p></div></footer>
+<footer><div class="wrap"><b>CAPfolio</b><p>Empowering Wealth. Enabling Growth. Creating Financial Freedom.</p><p><a class="yt" href="https://www.youtube.com/@capfolio-f5d" target="_blank" rel="noopener">Follow CAPfolio on YouTube</a></p><p>Investments in the securities market are subject to market risk. Trading in futures and options carries a high level of risk and may not suit every investor. Read all related documents carefully and consider your risk appetite before investing. Past performance does not guarantee future returns.</p></div></footer>
 <dialog class="pm" id="pm" aria-labelledby="pmt"><div class="box"><button class="x" type="button" aria-label="Close">&times;</button><span class="tag">CAPfolio</span><h3 id="pmt"></h3><p class="desc"></p><div class="acts"><a class="btn solid" id="pmwa" target="_blank" rel="noopener">Ask on WhatsApp for more details</a></div></div></dialog>
 <script>
 (function(){var def="919074789216";
@@ -329,3 +339,5 @@ dlg.querySelector(".x").addEventListener("click",function(){dlg.close();});
 dlg.addEventListener("click",function(e){if(e.target===dlg){dlg.close();}});
 })();
 </script>
+</body>
+</html>
